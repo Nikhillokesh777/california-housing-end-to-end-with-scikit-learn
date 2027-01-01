@@ -45,8 +45,13 @@ def stratified_split(df, test_size=0.2, random_state=42):
     return train_set, test_set
     pass
 
-# Step 4 - explore_correlations (not yet solved)
-# TODO: implement
+# Step 4 - explore_correlations
+def explore_correlations(df):
+    return (
+        df.corr(numeric_only=True)["median_house_value"]
+        .drop("median_house_value")
+        .sort_values(ascending=False)
+    )
 
 # Step 5 - add_ratio_features (not yet solved)
 # TODO: implement
