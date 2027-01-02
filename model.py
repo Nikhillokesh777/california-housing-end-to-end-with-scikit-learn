@@ -154,8 +154,10 @@ def build_preprocessing(n_clusters=10, gamma=1.0, random_state=42):
         remainder=numeric_pipeline(),
     )
 
-# Step 11 - rmse (not yet solved)
-# TODO: implement
+# Step 11 - rmse
+from sklearn.metrics import root_mean_squared_error
+def rmse(y_true, y_pred):
+    return float(root_mean_squared_error(y_true,y_pred))
 
 # Step 12 - dummy_baseline_rmse (not yet solved)
 # TODO: implement
